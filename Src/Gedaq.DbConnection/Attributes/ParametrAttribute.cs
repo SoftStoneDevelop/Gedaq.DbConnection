@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Data;
+using System.Diagnostics;
 
 namespace Gedaq.DbConnection.Attributes
 {
@@ -7,6 +8,7 @@ namespace Gedaq.DbConnection.Attributes
     /// An attribute for specifying a parameter passed in a request.
     /// </summary>
     /// <seealso href="https://github.com/SoftStoneDevelop/Gedaq.DbConnection/blob/main/Documentation/Parametr.md"/>
+    [Conditional("INCLUDE_GENERATOR_ATTRIBUTES")]
     [AttributeUsage(AttributeTargets.Class | AttributeTargets.Struct | AttributeTargets.Method, AllowMultiple = true)]
     public sealed class ParametrAttribute : Attribute
     {

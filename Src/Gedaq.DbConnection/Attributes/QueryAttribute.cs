@@ -1,5 +1,6 @@
 ﻿using Gedaq.Common.Enums;
 using System;
+using System.Diagnostics;
 
 namespace Gedaq.DbConnection.Attributes
 {
@@ -7,6 +8,7 @@ namespace Gedaq.DbConnection.Attributes
     /// Attribute for generating a database query method
     /// </summary>
     /// <seealso href="https://github.com/SoftStoneDevelop/Gedaq.DbConnection/blob/main/Documentation/Query.md"/>
+    [Conditional("INCLUDE_GENERATOR_ATTRIBUTES")]
     [AttributeUsage(AttributeTargets.Class | AttributeTargets.Struct | AttributeTargets.Method, AllowMultiple = true)]
     public sealed class QueryAttribute : Attribute
     {
